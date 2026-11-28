@@ -3,7 +3,7 @@
 ==========================================
 Name: Kabir
 Roll Number: 2601730351
-Date: Sat Nov 28 10:48:37 IST 2026
+Date: Sat Nov 28 17:57:44 IST 2026
 
 ----- CPU INFORMATION -----
 CPU Model: Apple M5
@@ -14,10 +14,9 @@ Total Memory: 16.00 GB
 Estimated Used Memory: 5.92 GB
 
 ----- TOP 3 PROCESSES BY CPU USAGE -----
- 9614 /Applications/Mi  20.8
-  420 /usr/libexec/run  13.1
-  416 /System/Library/   6.0
- 1093 /usr/libexec/tru   4.6
+ 9614 /Applications/Mi  22.8
+  420 /usr/libexec/run  13.7
+15358 /System/Library/  10.5
 
 ==========================================
 Report generated successfully.

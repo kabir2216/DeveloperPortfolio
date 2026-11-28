@@ -35,7 +35,7 @@ fi
 
 echo ""
 echo "----- TOP 3 PROCESSES BY CPU USAGE -----"
-ps -Ao pid,comm,%cpu | sort -k3 -nr | head -4
+ps -Ao pid,comm,%cpu | sort -k3 -nr | head -3
 
 echo ""
 echo "=========================================="

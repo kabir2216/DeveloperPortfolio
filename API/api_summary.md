@@ -2,7 +2,9 @@
 
 ## 1. GitHub User API
 
-**API Endpoint:** https://api.github.com/users/kabir2216
+**Endpoint:** https://api.github.com/users/kabir2216
+
+**HTTP Method:** GET
 
 The GitHub REST API was used to retrieve public profile information.
 
@@ -12,23 +14,22 @@ The GitHub REST API was used to retrieve public profile information.
 | Public Repositories | 1 |
 | Followers | 0 |
 | Following | 0 |
-| Public Gists | 0 |
 | Account Created | 2026-08-25 |
-| Profile URL | https://github.com/kabir2216 |
 
-The real name, location, email and bio were not publicly provided by the API.
+The real name and other optional profile details were not publicly provided in the API response.
 
 ## 2. JSONPlaceholder Posts API
 
-**API Endpoint:** https://jsonplaceholder.typicode.com/posts?userId=1
+**Endpoint:** https://jsonplaceholder.typicode.com/posts?userId=1
 
-The JSONPlaceholder API was used to retrieve sample post data.
+**HTTP Method:** GET
 
-- HTTP Method: GET
+The JSONPlaceholder API was used to retrieve sample posts for user ID 1.
+
+- HTTP Status: 200 OK
 - User ID: 1
 - Number of posts retrieved: 10
 - Response format: JSON
-- HTTP Status: 200 OK
 
 ### JSON Fields
 
@@ -39,21 +40,52 @@ The JSONPlaceholder API was used to retrieve sample post data.
 | title | String | Post title |
 | body | String | Post content |
 
-### Sample Record
+## 3. Python API Script
 
-The first retrieved record contains:
+**File:** fetch_api_data.py
 
-- userId: 1
-- id: 1
-- title: sunt aut facere repellat provident occaecati excepturi optio reprehenderit
+The Python script uses the urllib library to send GET requests to both public APIs.
 
-## 3. Tools and Commands Used
+It:
+- Retrieves the GitHub profile.
+- Retrieves JSONPlaceholder posts.
+- Saves the responses as JSON files.
+- Displays HTTP status codes.
+- Prints a summary of the retrieved information.
+- Handles network and HTTP errors.
 
-- curl -L: Sends HTTP requests and follows redirects.
-- Python json.tool: Formats and validates JSON data.
-- GitHub REST API: Retrieves public GitHub profile information.
-- JSONPlaceholder: Provides sample JSON data for testing.
+**Execution command:**
 
-## 4. Conclusion
+`python3 API/fetch_api_data.py`
 
-The API exercise successfully retrieved public GitHub profile information and sample post data. Both JSON responses were validated using Python's JSON formatting tool.
+## 4. Files Created
+
+- github_profile.json
+- posts.json
+- sample_posts.json
+- fetch_api_data.py
+- api_summary.md
+
+## 5. Tools Used
+
+- Python 3
+- urllib
+- JSON
+- Python json.tool
+- curl
+- GitHub REST API
+- JSONPlaceholder API
+
+## 6. JSON Validation
+
+The following commands were used:
+
+`python3 -m json.tool API/github_profile.json`
+
+`python3 -m json.tool API/sample_posts.json`
+
+Both JSON files passed validation.
+
+## 7. Conclusion
+
+The API exercise demonstrated how to retrieve information from public REST APIs using HTTP GET requests, process JSON responses, save data into files, and validate JSON structures using Python.
