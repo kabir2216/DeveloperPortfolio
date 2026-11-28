@@ -16,19 +16,18 @@ The GitHub REST API was used to retrieve public profile information.
 | Following | 0 |
 | Account Created | 2026-08-25 |
 
-The real name and other optional profile details were not publicly provided in the API response.
+The real name was not publicly provided in the API response.
 
 ## 2. JSONPlaceholder Posts API
 
-**Endpoint:** https://jsonplaceholder.typicode.com/posts?userId=1
+**Endpoint:** https://jsonplaceholder.typicode.com/posts
 
 **HTTP Method:** GET
 
-The JSONPlaceholder API was used to retrieve sample posts for user ID 1.
+The JSONPlaceholder API was used to retrieve all public sample posts.
 
 - HTTP Status: 200 OK
-- User ID: 1
-- Number of posts retrieved: 10
+- Number of posts retrieved: 100
 - Response format: JSON
 
 ### JSON Fields
@@ -48,10 +47,10 @@ The Python script uses the urllib library to send GET requests to both public AP
 
 It:
 - Retrieves the GitHub profile.
-- Retrieves JSONPlaceholder posts.
-- Saves the responses as JSON files.
+- Retrieves all 100 JSONPlaceholder posts.
+- Saves responses as JSON files.
 - Displays HTTP status codes.
-- Prints a summary of the retrieved information.
+- Prints a summary of retrieved information.
 - Handles network and HTTP errors.
 
 **Execution command:**
@@ -66,17 +65,31 @@ It:
 - fetch_api_data.py
 - api_summary.md
 
-## 5. Tools Used
+## 5. REST API and HTTP Status Codes
 
-- Python 3
-- urllib
-- JSON
-- Python json.tool
-- curl
-- GitHub REST API
-- JSONPlaceholder API
+A REST API allows different software applications to communicate and exchange data over the internet using HTTP methods such as GET. It commonly sends and receives information in JSON format.
 
-## 6. JSON Validation
+- **200 OK:** The request was successful and the server returned the requested data.
+- **404 Not Found:** The requested resource could not be found on the server.
+
+## 6. JSON Extraction Using jq
+
+The following command extracts four fields from the GitHub profile:
+
+`cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'`
+
+- `name`: Retrieves the user's public name.
+- `repos`: Retrieves the number of public repositories.
+- `followers`: Retrieves the number of followers.
+- `joined`: Retrieves the account creation date.
+
+The following command counts the posts:
+
+`cat API/sample_posts.json | jq length`
+
+Output: `100`
+
+## 7. JSON Validation
 
 The following commands were used:
 
@@ -86,6 +99,16 @@ The following commands were used:
 
 Both JSON files passed validation.
 
-## 7. Conclusion
+## 8. Tools Used
 
-The API exercise demonstrated how to retrieve information from public REST APIs using HTTP GET requests, process JSON responses, save data into files, and validate JSON structures using Python.
+- Python 3
+- urllib
+- JSON
+- jq
+- curl
+- GitHub REST API
+- JSONPlaceholder API
+
+## 9. Conclusion
+
+The API exercise demonstrated how to retrieve information from public REST APIs using HTTP GET requests, process JSON responses, save data into files, extract specific fields, and validate JSON structures using Python.
