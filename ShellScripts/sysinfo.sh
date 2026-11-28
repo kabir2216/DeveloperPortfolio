@@ -6,7 +6,7 @@ echo "=========================================="
 echo "       SYSTEM INFORMATION REPORT"
 echo "=========================================="
 echo "Name: Kabir"
-echo "Roll Number: REPLACE_WITH_ROLL_NUMBER"
+echo "Roll Number: 2601730351"
 echo "Date: $(date)"
 echo ""
 
