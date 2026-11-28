@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Kabir
+Roll Number: REPLACE_WITH_ROLL_NUMBER
+Date: Sat Nov 28 10:46:02 IST 2026
+
+----- CPU INFORMATION -----
+CPU Model: Apple M5
+CPU Cores: 10
+
+----- MEMORY INFORMATION -----
+Total Memory: 16.00 GB
+Estimated Used Memory: 6.24 GB
+
+----- TOP 3 PROCESSES BY CPU USAGE -----
+ 9614 /Applications/Mi  22.7
+  420 /usr/libexec/run  14.9
+  416 /System/Library/   8.6
+  689 /System/Library/   4.3
+
+==========================================
+Report generated successfully.
+==========================================
