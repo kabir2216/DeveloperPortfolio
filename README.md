@@ -8,8 +8,8 @@ A beginner developer portfolio created as an academic capstone project.
 - **University:** K.R. Mangalam University
 - **Degree:** B.Tech – Computer Science Engineering (AI & ML)
 - **Expected Graduation:** 2030
-- **GitHub:** https://github.com/kabir2216
-- **LinkedIn:** https://www.linkedin.com/in/kabir-deshwal-866b13431/
+- **GitHub:** [kabir2216](https://github.com/kabir2216)
+- **LinkedIn:** [Kabir's LinkedIn](https://www.linkedin.com/in/kabir-deshwal-866b13431/)
 
 ## Project Sections
 
@@ -31,12 +31,11 @@ A beginner developer portfolio created as an academic capstone project.
 - [Resume PDF](Portfolio/resume.pdf)
 - [AI/ML Learning Roadmap](Portfolio/learning_roadmap.md)
 
-### Portfolio Website
-- [Open Portfolio Website](index.html)
+## Portfolio Website
+- [Open Portfolio Website](https://kabir2216.github.io/DeveloperPortfolio/)
 - [Homepage Screenshot](Screenshots/portfolio_homepage.png)
 
 ## Technologies and Tools
-
 - Python
 - Git and GitHub
 - macOS Terminal
